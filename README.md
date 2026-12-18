@@ -1,7 +1,6 @@
-<a href="https://www.linkedin.com/in/dhinesh-ram-saravanan-1634b91ab"><img src="assets/banner.svg" alt="Dhinesh Ram Saravanan. I build production systems for small businesses: billing, ERP, clinic, warehouse, planning and AI agents. Open to freelance work, London." width="100%"></a>
+<p align="center"><a href="https://www.linkedin.com/in/dhinesh-ram-saravanan-1634b91ab"><img src="assets/card.svg" width="100%" align="top" alt="Wondering if AI or a system could do that job for you? It probably can. Dhinesh Ram Saravanan: I build AI agents, voice agents, automations and business apps that real businesses run on every day. Open to freelance work. Tools: Claude, OpenAI, LangChain, Hugging Face, TensorFlow, scikit-learn, n8n, Make, Zapier, Python, TypeScript, React, Next.js, Supabase, PostgreSQL, MySQL, Docker, Vercel, Android."></a><a href="https://www.linkedin.com/in/dhinesh-ram-saravanan-1634b91ab"><img src="assets/dock-linkedin.svg" width="99.95%" align="top" alt="Connect on LinkedIn"></a></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/dhinesh-ram-saravanan-1634b91ab"><img src="https://img.shields.io/badge/Hire_me-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Hire me on LinkedIn"></a>
   <a href="#live-demos"><img src="https://img.shields.io/badge/Try_the-live_demos-ffb547?style=for-the-badge" alt="Try the live demos"></a>
 </p>
 
